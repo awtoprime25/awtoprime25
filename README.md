@@ -15,7 +15,7 @@
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=rust,cpp,cs,ts,js&theme=dark" />
+<img src="https://skillicons.dev/icons?i=rust,cpp,cs,ts,js,lua&theme=dark" />
 <br />
 <img src="https://skillicons.dev/icons?i=html,css,php,py&theme=dark" />
 
@@ -47,7 +47,7 @@
 
 <img src="https://img.shields.io/badge/Claude_Code-000000?style=for-the-badge&logo=claude&logoColor=D97757" />
 <img src="https://img.shields.io/badge/OpenCode-000000?style=for-the-badge&logo=gnubash&logoColor=ffffff" />
-<img src="https://img.shields.io/badge/Freebuff-000000?style=for-the-badge&logo=codeberg&logoColor=ffffff" />
+<img src="https://img.shields.io/badge/Freebuff-000000?style=for-the-badge&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAByklEQVR42u2Xv04CQRDGf3PHIRJosLDzBYyxsbK18hVsfAAfwcbGyt4HMVbGWGGjBYWVlZUUGoMmJqJwOzazyYZ4BxyHNExCSPbffPvNzjdzoqp1FmgRC7YlgIUDqEyxVgqcr2UAiAAHDOZxwXELREQ%2BVbUGrBVg4c32REUARMCXqu4Dp8A6EE%2Fo2AErwDVwmHvDMULkgDtgy0IQBbGVjBiL7UuAHrBpTCR%2Fra%2FkPLgB0DLqh%2FaTYF7GAI8DoIXfQGQHyUgsUztcM%2FYM7f8eeDc%2FOmsaeuoPgFugEdwytG%2BgZnPPBnZmAJ7KFGgD28AxUB2JexV4AI6AvgGp5OlBESFqACfAbsa6HeAc6Nj5aVlK6JmoBGz0A6Hy8zUgEpFUVbVMKR4NR2zOI2A1mH8FXlQ1KUuKJxGcM%2BASaAJPQNfew9wB%2BLS7EJE2gKrGFgal5GqYZw1z3DQNcP%2FdDzgRSe1hurIbEheonssZm1tDUrdC4oL1NcuEJMiEUgH4fO8BV8CejXVMXm%2BADQPVBR4t7aZmY5JyrFYRMUCe9pZpwQfwk1VuZwXgbRgw5iXZt2hekHSeTWkShEZHxijqfNpqOHXHu%2FwwWQKYxH4Bjf%2BNa%2BL5jkcAAAAASUVORK5CYII%3D" />
 <img src="https://img.shields.io/badge/MiMo_Code-000000?style=for-the-badge&logo=xiaomi&logoColor=ffffff" />
 <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=ffffff" />
 <img src="https://img.shields.io/badge/Gemini_CLI-000000?style=for-the-badge&logo=googlegemini&logoColor=ffffff" />
